@@ -28,7 +28,7 @@ func UnmarshalEthAddress(v any) (ethcommon.Address, error) {
 		return ethcommon.Address{}, errors.New("invalid string input: must not be empty")
 	}
 	if ok := ethcommon.IsHexAddress(s); !ok {
-		return ethcommon.Address{}, errors.New("invalid string input: must be an eth address")
+		return ethcommon.Address{}, errors.New("invalid string input: must be eth address")
 	}
 
 	return ethcommon.HexToAddress(s), nil

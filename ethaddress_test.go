@@ -59,7 +59,7 @@ func TestUnmarshalEthAddress(t *testing.T) {
 			{
 				"string: invalid",
 				"invalid",
-				"invalid string input: must be an eth address",
+				"invalid string input: must be eth address",
 			},
 		}
 
